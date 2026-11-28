@@ -1,0 +1,56 @@
+# Prerequisites / Build Directories
+build/
+bin/
+lib/
+out/
+
+# CMake Artifacts
+CMakeCache.txt
+CMakeFiles/
+cmake_install.cmake
+install_manifest.txt
+compile_commands.json
+CTestTestfile.cmake
+Testing/
+
+# Compiler / Ninja Modules & Object files
+*.o
+*.obj
+*.a
+*.so
+*.dylib
+*.dll
+*.pcm
+*.d
+.ninja_deps
+.ninja_log
+
+# Archives & Distribution Packages
+*.zip
+organon.zip
+*.tar
+*.tar.gz
+*.tgz
+*.7z
+
+# IDEs & Editor Metadata
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+.cache/
+
+# OS Specific
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# Jupyter / Python Caches
+.ipynb_checkpoints/
+__pycache__/
+*.pyc
